@@ -148,3 +148,7 @@ is skipped to avoid noise from automatic browser requests.
 ## Author
 
 Shashwat Singh
+
+## License
+
+MIT © Shashwat Singh
